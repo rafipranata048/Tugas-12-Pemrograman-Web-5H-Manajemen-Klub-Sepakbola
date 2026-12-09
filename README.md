@@ -135,35 +135,39 @@ Bagian ini berisi dokumentasi visual implementasi fitur pada aplikasi.
 
 ### Halaman Login
 
-<!-- Tambahkan screenshot login di sini -->
+![Halaman Login](docs/screenshots/login.png)
 
 ### Halaman Register
 
-<!-- Tambahkan screenshot register di sini -->
+![Halaman Login](docs/screenshots/register.png)
 
 ### Dashboard
 
-<!-- Tambahkan screenshot dashboard di sini -->
+![Halaman Login](docs/screenshots/dashboard.png)
 
 ### Manajemen Klub
 
-<!-- Tambahkan screenshot halaman data klub di sini -->
+![Halaman Login](docs/screenshots/management-klub.png)
 
-### Form Upload Foto Klub
+### Form Upload Klub
 
-<!-- Tambahkan screenshot form upload di sini -->
+![Halaman Login](docs/screenshots/club-upload-form.png)
 
-### Hasil Foto yang Berhasil Diunggah
+### Manajemen Pemain
 
-<!-- Tambahkan screenshot foto klub di sini -->
+![Halaman Login](docs/screenshots/player-management.png)
 
-### Pengujian JWT melalui Postman
+### Form Upload Pemain
 
-<!-- Tambahkan screenshot pengujian JWT di sini -->
+![Halaman Login](docs/screenshots/player-upload-form.png)
 
-### Pengujian REST API melalui Postman
+### Manajemen Staff
 
-<!-- Tambahkan screenshot pengujian API di sini -->
+![Halaman Login](docs/screenshots/staff-management.png)
+
+### Form Upload Staff
+
+![Halaman Login](docs/screenshots/staff-upload-form.png)
 
 ## 6\. Struktur Project
 
